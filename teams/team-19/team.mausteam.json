@@ -1,0 +1,26 @@
+{
+  "format": "openmaus.team",
+  "version": 1,
+  "team": {
+    "name": "测试工程师",
+    "description": "从测试视角评审需求：把模糊描述转成可测的验收标准、按风险排序的测试点和必须由产品拍板的规则清单。",
+    "members": [
+      {
+        "key": "bot-1",
+        "name": "测试工程师",
+        "title": "Specialist",
+        "description": "",
+        "appearance": {
+          "color": "green"
+        }
+      }
+    ],
+    "room": {
+      "name": "测试工程师 Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "mentions"
+      }
+    }
+  }
+}

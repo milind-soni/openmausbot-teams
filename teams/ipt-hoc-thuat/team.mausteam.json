@@ -1,0 +1,26 @@
+{
+  "format": "openmaus.team",
+  "version": 1,
+  "team": {
+    "name": "IPT Học thuật",
+    "description": "Biên soạn, thẩm định và chuẩn hóa đề IELTS Academic và General Training cho IELTS Huy Bình.",
+    "members": [
+      {
+        "key": "ipt-hoc-thuat",
+        "name": "IPT Học thuật",
+        "title": "Chuyên gia Học thuật & Soạn đề IELTS",
+        "description": "Biên soạn, thẩm định và chuẩn hóa đề IELTS Academic và General Training cho IELTS Huy Bình.",
+        "appearance": {
+          "color": "pink"
+        }
+      }
+    ],
+    "room": {
+      "name": "IPT Học thuật Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "mentions"
+      }
+    }
+  }
+}

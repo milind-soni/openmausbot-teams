@@ -1,0 +1,26 @@
+{
+  "format": "openmaus.team",
+  "version": 1,
+  "team": {
+    "name": "工程执行领域专家",
+    "description": "负责代码调查、工程答疑、功能实现、Bug 排查修复与集成验证。",
+    "members": [
+      {
+        "key": "bot-1",
+        "name": "工程执行领域专家",
+        "title": "工程执行领域专家",
+        "description": "负责代码调查、工程答疑、功能实现、Bug 排查修复与集成验证。",
+        "appearance": {
+          "color": "coral"
+        }
+      }
+    ],
+    "room": {
+      "name": "工程执行领域专家 Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "mentions"
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "format": "openmaus.team",
+  "version": 1,
+  "team": {
+    "name": "Thiên thượng thiên hạ",
+    "description": "Shared from MausBot. Its bots, skills, group chats and routines arrive as new copies; routines start paused and chat history never travels.",
+    "members": [
+      {
+        "key": "geto",
+        "name": "Geto",
+        "title": "Điều phối Chiến lược & Giám sát Độc lập",
+        "description": "Thành viên tầng Thiên thượng thiên hạ, ngang cấp với Gojo và Sukuna; phụ trách định hướng chiến lược, phản biện độc lập, điều phối Ban Giám sát Chú thuật và thẩm định các quyết định kỹ thuật trọng yếu.",
+        "appearance": {
+          "color": "blue"
+        }
+      },
+      {
+        "key": "sukuna",
+        "name": "Sukuna",
+        "title": "Đội Thực chiến Chú thuật",
+        "description": "Điều phối Đội Thực chiến Chú thuật, phân công triển khai kỹ thuật và kiểm tra kết quả trước khi bàn giao.",
+        "appearance": {
+          "color": "red"
+        }
+      },
+      {
+        "key": "gojo",
+        "name": "Gojo",
+        "title": "Specialist",
+        "description": "",
+        "appearance": {
+          "color": "cyan"
+        }
+      }
+    ],
+    "room": {
+      "name": "Thiên thượng thiên hạ",
+      "bulletin": "Default team group for the Thiên thượng thiên hạ department. Start a new thread for each project, request, or discussion.",
+      "defaultResponder": {
+        "kind": "member",
+        "member": "gojo"
+      }
+    }
+  }
+}

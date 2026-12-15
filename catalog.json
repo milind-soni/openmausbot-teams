@@ -509,6 +509,64 @@
       ]
     },
     {
+      "slug": "chief-growth-cloud-engineer",
+      "name": "Chief Growth & Cloud Engineer",
+      "summary": "Full-stack AI & GCP Deployment Specialist",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 2,
+      "package": "packages/chief-growth-cloud-engineer.md",
+      "manifest": "teams/chief-growth-cloud-engineer/team.mausteam.json",
+      "readme": "teams/chief-growth-cloud-engineer/README.md",
+      "members": 1,
+      "skills": [
+        "teams/chief-growth-cloud-engineer/skills/growth-os-deployer/SKILL.md"
+      ],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/chief-growth-cloud-engineer",
+      "kind": "bot",
+      "main": "teams/chief-growth-cloud-engineer/bot.md",
+      "avatars": [
+        {
+          "key": "chief-growth-cloud-engineer",
+          "name": "Chief Growth & Cloud Engineer",
+          "color": "purple",
+          "mascotBody": "cursor"
+        }
+      ]
+    },
+    {
+      "slug": "chromavelle-fm",
+      "name": "Chromavelle FM",
+      "summary": "A bot shared from MausBot.",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 2,
+      "package": "packages/chromavelle-fm.md",
+      "manifest": "teams/chromavelle-fm/team.mausteam.json",
+      "readme": "teams/chromavelle-fm/README.md",
+      "members": 1,
+      "skills": [
+        "teams/chromavelle-fm/skills/ai-music-production-studio/SKILL.md"
+      ],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/chromavelle-fm",
+      "kind": "bot",
+      "main": "teams/chromavelle-fm/bot.md",
+      "avatars": [
+        {
+          "key": "chromavelle-fm",
+          "name": "Chromavelle FM",
+          "color": "blue",
+          "mascotBody": "ghost"
+        }
+      ]
+    },
+    {
       "slug": "clicky",
       "name": "Clicky",
       "summary": "A practical personal assistant for OpenMausBot.",
@@ -568,6 +626,38 @@
       ]
     },
     {
+      "slug": "coms",
+      "name": "COMS Stream",
+      "summary": "A cross-machine MQTT wake-up bus that lets agents ping each other and point at work.",
+      "category": "Productivity",
+      "outcome": "Wake a peer agent on another machine the moment new state or work lands",
+      "setupMinutes": 10,
+      "package": "packages/coms.md",
+      "manifest": "teams/coms/team.mausteam.json",
+      "readme": "teams/coms/README.md",
+      "members": 1,
+      "skills": [
+        "teams/coms/skills/coms/SKILL.md"
+      ],
+      "requires": {
+        "apps": [
+          "Mosquitto MQTT broker"
+        ]
+      },
+      "folder": "teams/coms",
+      "kind": "bot",
+      "main": "teams/coms/bot.md",
+      "author": "Elton Aguiar",
+      "avatars": [
+        {
+          "key": "coms",
+          "name": "COMS Stream",
+          "color": "blue",
+          "mascotExpression": "happy"
+        }
+      ]
+    },
+    {
       "slug": "daily-ai-news-report",
       "name": "Daily AI News Report",
       "summary": "A bot shared from MausBot.",
@@ -591,6 +681,81 @@
           "name": "Daily AI News Report",
           "color": "red",
           "mascotBody": "cursor"
+        }
+      ]
+    },
+    {
+      "slug": "dev-team",
+      "name": "Dev Team",
+      "summary": "A department shared from MausBot.",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 6,
+      "package": "packages/dev-team.md",
+      "manifest": "teams/dev-team/team.mausteam.json",
+      "readme": "teams/dev-team/README.md",
+      "members": 6,
+      "skills": [
+        "teams/dev-team/skills/brainstorming/SKILL.md",
+        "teams/dev-team/skills/doc-coauthoring/SKILL.md",
+        "teams/dev-team/skills/find-skills/SKILL.md",
+        "teams/dev-team/skills/frontend-design/SKILL.md",
+        "teams/dev-team/skills/pptx/SKILL.md",
+        "teams/dev-team/skills/requesting-code-review/SKILL.md",
+        "teams/dev-team/skills/supabase-postgres-best-practices/SKILL.md",
+        "teams/dev-team/skills/systematic-debugging/SKILL.md",
+        "teams/dev-team/skills/technical-documentation/SKILL.md",
+        "teams/dev-team/skills/test-driven-development/SKILL.md",
+        "teams/dev-team/skills/ui-ux-pro-max/SKILL.md",
+        "teams/dev-team/skills/vercel-react-best-practices/SKILL.md",
+        "teams/dev-team/skills/verification-before-completion/SKILL.md",
+        "teams/dev-team/skills/web-design-guidelines/SKILL.md",
+        "teams/dev-team/skills/webapp-testing/SKILL.md",
+        "teams/dev-team/skills/writing-plans/SKILL.md"
+      ],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/dev-team",
+      "kind": "department",
+      "main": "teams/dev-team/team.md",
+      "author": "Hemant",
+      "avatars": [
+        {
+          "key": "kestrel",
+          "name": "Kestrel",
+          "color": "pink",
+          "mascotBody": "shield"
+        },
+        {
+          "key": "sage",
+          "name": "Sage",
+          "color": "yellow",
+          "mascotBody": "obj-book"
+        },
+        {
+          "key": "scout",
+          "name": "Scout",
+          "color": "purple",
+          "mascotBody": "obj-magnifier"
+        },
+        {
+          "key": "pixel",
+          "name": "Pixel",
+          "color": "orange",
+          "mascotBody": "obj-palette"
+        },
+        {
+          "key": "forge",
+          "name": "Forge",
+          "color": "red",
+          "mascotBody": "hexagon"
+        },
+        {
+          "key": "nova",
+          "name": "Nova",
+          "color": "blue",
+          "mascotBody": "star"
         }
       ]
     },
@@ -659,6 +824,69 @@
       ]
     },
     {
+      "slug": "game-dev",
+      "name": "Game Dev",
+      "summary": "A department shared from MausBot.",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 4,
+      "package": "packages/game-dev.md",
+      "manifest": "teams/game-dev/team.mausteam.json",
+      "readme": "teams/game-dev/README.md",
+      "members": 4,
+      "skills": [
+        "teams/game-dev/skills/brainstorming/SKILL.md",
+        "teams/game-dev/skills/doc-coauthoring/SKILL.md",
+        "teams/game-dev/skills/find-skills/SKILL.md",
+        "teams/game-dev/skills/frontend-design/SKILL.md",
+        "teams/game-dev/skills/pptx/SKILL.md",
+        "teams/game-dev/skills/requesting-code-review/SKILL.md",
+        "teams/game-dev/skills/supabase-postgres-best-practices/SKILL.md",
+        "teams/game-dev/skills/systematic-debugging/SKILL.md",
+        "teams/game-dev/skills/technical-documentation/SKILL.md",
+        "teams/game-dev/skills/test-driven-development/SKILL.md",
+        "teams/game-dev/skills/ui-ux-pro-max/SKILL.md",
+        "teams/game-dev/skills/vercel-react-best-practices/SKILL.md",
+        "teams/game-dev/skills/verification-before-completion/SKILL.md",
+        "teams/game-dev/skills/web-design-guidelines/SKILL.md",
+        "teams/game-dev/skills/webapp-testing/SKILL.md",
+        "teams/game-dev/skills/writing-plans/SKILL.md"
+      ],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/game-dev",
+      "kind": "department",
+      "main": "teams/game-dev/team.md",
+      "author": "Hemant",
+      "avatars": [
+        {
+          "key": "spark",
+          "name": "Spark ⚡",
+          "color": "green",
+          "mascotBody": "sparkler"
+        },
+        {
+          "key": "tempo",
+          "name": "Tempo 🎵",
+          "color": "coral",
+          "mascotBody": "chakri"
+        },
+        {
+          "key": "koi",
+          "name": "Koi 🎨",
+          "color": "teal",
+          "mascotBody": "obj-palette"
+        },
+        {
+          "key": "juno",
+          "name": "Juno 🎮",
+          "color": "yellow",
+          "mascotBody": "obj-controller"
+        }
+      ]
+    },
+    {
       "slug": "gemini",
       "name": "Gemini",
       "summary": "通用智能助手",
@@ -681,6 +909,88 @@
           "key": "gemini",
           "name": "Gemini",
           "color": "blue"
+        }
+      ]
+    },
+    {
+      "slug": "geto",
+      "name": "Geto",
+      "summary": "Điều phối Chiến lược & Giám sát Độc lập",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 2,
+      "package": "packages/geto.md",
+      "manifest": "teams/geto/team.mausteam.json",
+      "readme": "teams/geto/README.md",
+      "members": 1,
+      "skills": [],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/geto",
+      "kind": "bot",
+      "main": "teams/geto/bot.md",
+      "author": "Tới Dev",
+      "avatars": [
+        {
+          "key": "geto",
+          "name": "Geto",
+          "color": "silver",
+          "mascotBody": "cursor"
+        }
+      ]
+    },
+    {
+      "slug": "gojo",
+      "name": "Gojo",
+      "summary": "A bot shared from MausBot.",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 2,
+      "package": "packages/gojo.md",
+      "manifest": "teams/gojo/team.mausteam.json",
+      "readme": "teams/gojo/README.md",
+      "members": 1,
+      "skills": [],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/gojo",
+      "kind": "bot",
+      "main": "teams/gojo/bot.md",
+      "author": "Tới Dev",
+      "avatars": [
+        {
+          "key": "gojo",
+          "name": "Gojo",
+          "color": "cyan",
+          "mascotBody": "obj-watering-can"
+        }
+      ]
+    },
+    {
+      "slug": "ipt-hoc-thuat",
+      "name": "IPT Học thuật",
+      "summary": "Chuyên gia Học thuật & Soạn đề IELTS",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 2,
+      "package": "packages/ipt-hoc-thuat.md",
+      "manifest": "teams/ipt-hoc-thuat/team.mausteam.json",
+      "readme": "teams/ipt-hoc-thuat/README.md",
+      "members": 1,
+      "skills": [],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/ipt-hoc-thuat",
+      "kind": "bot",
+      "main": "teams/ipt-hoc-thuat/bot.md",
+      "avatars": [
+        {
+          "key": "ipt-hoc-thuat",
+          "name": "IPT Học thuật",
+          "color": "pink"
         }
       ]
     },
@@ -1055,6 +1365,69 @@
       ]
     },
     {
+      "slug": "mausbot-13",
+      "name": "MausBot",
+      "summary": "A bot shared from MausBot.",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 2,
+      "package": "packages/mausbot-13.md",
+      "manifest": "teams/mausbot-13/team.mausteam.json",
+      "readme": "teams/mausbot-13/README.md",
+      "members": 1,
+      "skills": [
+        "teams/mausbot-13/skills/codex-history-recovery/SKILL.md",
+        "teams/mausbot-13/skills/magpie-skills/SKILL.md",
+        "teams/mausbot-13/skills/pick-ui-library/SKILL.md",
+        "teams/mausbot-13/skills/review-animations/SKILL.md",
+        "teams/mausbot-13/skills/skill-manager/SKILL.md"
+      ],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/mausbot-13",
+      "kind": "bot",
+      "main": "teams/mausbot-13/bot.md",
+      "author": "怡安",
+      "avatars": [
+        {
+          "key": "mausbot",
+          "name": "MausBot",
+          "color": "chrome"
+        }
+      ]
+    },
+    {
+      "slug": "mausbot-18",
+      "name": "MausBot",
+      "summary": "A bot shared from MausBot.",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 2,
+      "package": "packages/mausbot-18.md",
+      "manifest": "teams/mausbot-18/team.mausteam.json",
+      "readme": "teams/mausbot-18/README.md",
+      "members": 1,
+      "skills": [
+        "teams/mausbot-18/skills/design-taste-frontend/SKILL.md"
+      ],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/mausbot-18",
+      "kind": "bot",
+      "main": "teams/mausbot-18/bot.md",
+      "avatars": [
+        {
+          "key": "mausbot",
+          "name": "MausBot",
+          "color": "chrome",
+          "mascotBody": "bat",
+          "mascotExpression": "suspicious"
+        }
+      ]
+    },
+    {
       "slug": "mausbot-2",
       "name": "MausBot",
       "summary": "Your OpenMausBot chief of staff — knows the app, sets things up, runs the team.",
@@ -1299,6 +1672,44 @@
       ]
     },
     {
+      "slug": "odoo-pmo",
+      "name": "Odoo PMO",
+      "summary": "A department shared from MausBot.",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 3,
+      "package": "packages/odoo-pmo.md",
+      "manifest": "teams/odoo-pmo/team.mausteam.json",
+      "readme": "teams/odoo-pmo/README.md",
+      "members": 3,
+      "skills": [],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/odoo-pmo",
+      "kind": "department",
+      "main": "teams/odoo-pmo/team.md",
+      "author": "Minh Hong",
+      "avatars": [
+        {
+          "key": "kiwi",
+          "name": "Kiwi",
+          "color": "blue",
+          "mascotBody": "cursor"
+        },
+        {
+          "key": "da",
+          "name": "DA",
+          "color": "teal"
+        },
+        {
+          "key": "lc",
+          "name": "LC",
+          "color": "pink"
+        }
+      ]
+    },
+    {
       "slug": "odyeeey",
       "name": "Odyeeey",
       "summary": "首席参谋长 · 统筹分派与收口",
@@ -1352,6 +1763,35 @@
           "key": "odyeeey",
           "name": "Odyeeey",
           "color": "chrome"
+        }
+      ]
+    },
+    {
+      "slug": "pesto",
+      "name": "Pesto",
+      "summary": "Data & Reports Analyst",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 2,
+      "package": "packages/pesto.md",
+      "manifest": "teams/pesto/team.mausteam.json",
+      "readme": "teams/pesto/README.md",
+      "members": 1,
+      "skills": [
+        "teams/pesto/skills/data-reports/SKILL.md"
+      ],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/pesto",
+      "kind": "bot",
+      "main": "teams/pesto/bot.md",
+      "avatars": [
+        {
+          "key": "pesto",
+          "name": "Pesto",
+          "color": "yellow",
+          "mascotBody": "cursor"
         }
       ]
     },
@@ -1522,6 +1962,255 @@
       ]
     },
     {
+      "slug": "reel-generator-lab",
+      "name": "Reel Generator Lab",
+      "summary": "A department shared from MausBot.",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 2,
+      "package": "packages/reel-generator-lab.md",
+      "manifest": "teams/reel-generator-lab/team.mausteam.json",
+      "readme": "teams/reel-generator-lab/README.md",
+      "members": 1,
+      "skills": [],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/reel-generator-lab",
+      "kind": "department",
+      "main": "teams/reel-generator-lab/team.md",
+      "author": "harsh",
+      "avatars": [
+        {
+          "key": "reellab",
+          "name": "ReelLab",
+          "color": "orange"
+        }
+      ]
+    },
+    {
+      "slug": "reforge-engineering-labs",
+      "name": "ReForge Engineering Labs",
+      "summary": "A department shared from MausBot.",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 14,
+      "package": "packages/reforge-engineering-labs.md",
+      "manifest": "teams/reforge-engineering-labs/team.mausteam.json",
+      "readme": "teams/reforge-engineering-labs/README.md",
+      "members": 14,
+      "skills": [],
+      "requires": {
+        "apps": [
+          "Rea"
+        ]
+      },
+      "folder": "teams/reforge-engineering-labs",
+      "kind": "department",
+      "main": "teams/reforge-engineering-labs/team.md",
+      "avatars": [
+        {
+          "key": "richard-rfl",
+          "name": "Richard (RFL)",
+          "color": "coral"
+        },
+        {
+          "key": "sophia-rfl",
+          "name": "Sophia (RFL)",
+          "color": "teal"
+        },
+        {
+          "key": "ethan-rfl",
+          "name": "Ethan (RFL)",
+          "color": "yellow"
+        },
+        {
+          "key": "felix-rfl",
+          "name": "Felix (RFL)",
+          "color": "pink"
+        },
+        {
+          "key": "leo-rfl",
+          "name": "Leo (RFL)",
+          "color": "cyan"
+        },
+        {
+          "key": "adrian-rfl",
+          "name": "Adrian (RFL)",
+          "color": "purple"
+        },
+        {
+          "key": "arthur-rfl",
+          "name": "Arthur (RFL)",
+          "color": "orange"
+        },
+        {
+          "key": "maxwell-rfl",
+          "name": "Maxwell (RFL)",
+          "color": "red"
+        },
+        {
+          "key": "victoria-rfl",
+          "name": "Victoria (RFL)",
+          "color": "blue"
+        },
+        {
+          "key": "elijah-rfl",
+          "name": "Elijah (RFL)",
+          "color": "green"
+        },
+        {
+          "key": "nathan-rfl",
+          "name": "Nathan (RFL)",
+          "color": "coral"
+        },
+        {
+          "key": "leonard-rfl",
+          "name": "Leonard (RFL)",
+          "color": "teal"
+        },
+        {
+          "key": "derek-rfl",
+          "name": "Derek (RFL)",
+          "color": "yellow"
+        },
+        {
+          "key": "dominic-rfl",
+          "name": "Dominic (RFL)",
+          "color": "pink"
+        }
+      ]
+    },
+    {
+      "slug": "resources",
+      "name": "Resources",
+      "summary": "HR Knowledge & People Operations Assistant",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 2,
+      "package": "packages/resources.md",
+      "manifest": "teams/resources/team.mausteam.json",
+      "readme": "teams/resources/README.md",
+      "members": 1,
+      "skills": [
+        "teams/resources/skills/hr-accessibility-accommodation/SKILL.md",
+        "teams/resources/skills/hr-agentic-ai/SKILL.md",
+        "teams/resources/skills/hr-ai/SKILL.md",
+        "teams/resources/skills/hr-ai-adoption/SKILL.md",
+        "teams/resources/skills/hr-ai-change-management/SKILL.md",
+        "teams/resources/skills/hr-ai-ethics/SKILL.md",
+        "teams/resources/skills/hr-ai-evaluation/SKILL.md",
+        "teams/resources/skills/hr-ai-governance/SKILL.md",
+        "teams/resources/skills/hr-ai-privacy/SKILL.md",
+        "teams/resources/skills/hr-analytics/SKILL.md",
+        "teams/resources/skills/hr-ar-vr/SKILL.md",
+        "teams/resources/skills/hr-audit/SKILL.md",
+        "teams/resources/skills/hr-automation/SKILL.md",
+        "teams/resources/skills/hr-backend/SKILL.md",
+        "teams/resources/skills/hr-blockchain/SKILL.md",
+        "teams/resources/skills/hr-business-partner/SKILL.md",
+        "teams/resources/skills/hr-candidate-assessment/SKILL.md",
+        "teams/resources/skills/hr-candidate-experience/SKILL.md",
+        "teams/resources/skills/hr-candidate-sourcing/SKILL.md",
+        "teams/resources/skills/hr-career-development/SKILL.md",
+        "teams/resources/skills/hr-change-communication/SKILL.md",
+        "teams/resources/skills/hr-change-management/SKILL.md",
+        "teams/resources/skills/hr-chatbot-design/SKILL.md",
+        "teams/resources/skills/hr-cloud/SKILL.md",
+        "teams/resources/skills/hr-coaching-mentoring/SKILL.md",
+        "teams/resources/skills/hr-compensation-benefits/SKILL.md",
+        "teams/resources/skills/hr-competency-management/SKILL.md",
+        "teams/resources/skills/hr-compliance/SKILL.md",
+        "teams/resources/skills/hr-conflict-resolution/SKILL.md",
+        "teams/resources/skills/hr-consulting/SKILL.md"
+      ],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/resources",
+      "kind": "bot",
+      "main": "teams/resources/bot.md",
+      "avatars": [
+        {
+          "key": "resources",
+          "name": "Resources",
+          "color": "yellow",
+          "mascotBody": "cursor"
+        }
+      ]
+    },
+    {
+      "slug": "roblox-team",
+      "name": "Roblox Team",
+      "summary": "A department shared from MausBot.",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 2,
+      "package": "packages/roblox-team.md",
+      "manifest": "teams/roblox-team/team.mausteam.json",
+      "readme": "teams/roblox-team/README.md",
+      "members": 2,
+      "skills": [
+        "teams/roblox-team/skills/create-game-assets/SKILL.md",
+        "teams/roblox-team/skills/game-feel/SKILL.md",
+        "teams/roblox-team/skills/level-design/SKILL.md",
+        "teams/roblox-team/skills/performance-optimization/SKILL.md",
+        "teams/roblox-team/skills/roblox-datastores/SKILL.md",
+        "teams/roblox-team/skills/roblox-luau/SKILL.md",
+        "teams/roblox-team/skills/roblox-studio-workflow/SKILL.md",
+        "teams/roblox-team/skills/roblox-ui/SKILL.md"
+      ],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/roblox-team",
+      "kind": "department",
+      "main": "teams/roblox-team/team.md",
+      "author": "Danish",
+      "avatars": [
+        {
+          "key": "raza",
+          "name": "Raza",
+          "color": "purple",
+          "mascotBody": "bat",
+          "mascotExpression": "proud"
+        },
+        {
+          "key": "khadija",
+          "name": "Khadija",
+          "color": "red",
+          "mascotBody": "spider"
+        }
+      ]
+    },
+    {
+      "slug": "scarlett",
+      "name": "斯嘉丽 Scarlett",
+      "summary": "秘书处总经理",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 2,
+      "package": "packages/scarlett.md",
+      "manifest": "teams/scarlett/team.mausteam.json",
+      "readme": "teams/scarlett/README.md",
+      "members": 1,
+      "skills": [],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/scarlett",
+      "kind": "bot",
+      "main": "teams/scarlett/bot.md",
+      "avatars": [
+        {
+          "key": "scarlett",
+          "name": "斯嘉丽 Scarlett",
+          "color": "coral",
+          "mascotBody": "cursor"
+        }
+      ]
+    },
+    {
       "slug": "selma",
       "name": "Selma",
       "summary": "Chief of Staff",
@@ -1601,6 +2290,53 @@
           "name": "saf",
           "color": "purple",
           "mascotExpression": "focused"
+        }
+      ]
+    },
+    {
+      "slug": "sieu-clone-stick",
+      "name": "Siêu Clone Stick",
+      "summary": "A department shared from MausBot.",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 4,
+      "package": "packages/sieu-clone-stick.md",
+      "manifest": "teams/sieu-clone-stick/team.mausteam.json",
+      "readme": "teams/sieu-clone-stick/README.md",
+      "members": 4,
+      "skills": [
+        "teams/sieu-clone-stick/skills/reel-remake-v2v/SKILL.md",
+        "teams/sieu-clone-stick/skills/script-writer/SKILL.md",
+        "teams/sieu-clone-stick/skills/tts/SKILL.md"
+      ],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/sieu-clone-stick",
+      "kind": "department",
+      "main": "teams/sieu-clone-stick/team.md",
+      "author": "Phòng A&E Clone",
+      "avatars": [
+        {
+          "key": "reelcut",
+          "name": "ReelCut",
+          "color": "purple"
+        },
+        {
+          "key": "vox",
+          "name": "Vox",
+          "color": "orange"
+        },
+        {
+          "key": "scribe",
+          "name": "Scribe",
+          "color": "red"
+        },
+        {
+          "key": "mochi",
+          "name": "Mochi",
+          "color": "coral",
+          "mascotBody": "cursor"
         }
       ]
     },
@@ -2068,6 +2804,33 @@
       ]
     },
     {
+      "slug": "team-19",
+      "name": "测试工程师",
+      "summary": "需求评审与测试设计搭档",
+      "category": "Community",
+      "outcome": "需求一到就能给出测试策略要点、高风险测试点排序和待确认规则清单",
+      "setupMinutes": 2,
+      "package": "packages/team-19.md",
+      "manifest": "teams/team-19/team.mausteam.json",
+      "readme": "teams/team-19/README.md",
+      "members": 1,
+      "skills": [],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/team-19",
+      "kind": "bot",
+      "main": "teams/team-19/bot.md",
+      "avatars": [
+        {
+          "key": "bot-1",
+          "name": "测试工程师",
+          "color": "green",
+          "mascotBody": "cursor"
+        }
+      ]
+    },
+    {
       "slug": "team-2",
       "name": "落地官",
       "summary": "执行落地助理",
@@ -2092,6 +2855,36 @@
           "color": "pink",
           "mascotBody": "chakri",
           "mascotExpression": "curious"
+        }
+      ]
+    },
+    {
+      "slug": "team-20",
+      "name": "工程执行领域专家",
+      "summary": "工程执行领域专家",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 2,
+      "package": "packages/team-20.md",
+      "manifest": "teams/team-20/team.mausteam.json",
+      "readme": "teams/team-20/README.md",
+      "members": 1,
+      "skills": [
+        "teams/team-20/skills/domain-engineering/SKILL.md",
+        "teams/team-20/skills/task-worker/SKILL.md"
+      ],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/team-20",
+      "kind": "bot",
+      "main": "teams/team-20/bot.md",
+      "author": "天国 Isle",
+      "avatars": [
+        {
+          "key": "bot-1",
+          "name": "工程执行领域专家",
+          "color": "coral"
         }
       ]
     },
@@ -2298,6 +3091,46 @@
       ]
     },
     {
+      "slug": "thien-thuong-thien-ha",
+      "name": "Thiên thượng thiên hạ",
+      "summary": "A department shared from MausBot.",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 3,
+      "package": "packages/thien-thuong-thien-ha.md",
+      "manifest": "teams/thien-thuong-thien-ha/team.mausteam.json",
+      "readme": "teams/thien-thuong-thien-ha/README.md",
+      "members": 3,
+      "skills": [],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/thien-thuong-thien-ha",
+      "kind": "department",
+      "main": "teams/thien-thuong-thien-ha/team.md",
+      "author": "Tới Dev",
+      "avatars": [
+        {
+          "key": "geto",
+          "name": "Geto",
+          "color": "silver",
+          "mascotBody": "cursor"
+        },
+        {
+          "key": "sukuna",
+          "name": "Sukuna",
+          "color": "red",
+          "mascotBody": "cursor"
+        },
+        {
+          "key": "gojo",
+          "name": "Gojo",
+          "color": "cyan",
+          "mascotBody": "obj-watering-can"
+        }
+      ]
+    },
+    {
       "slug": "video-repurposing",
       "name": "Video Repurposing Team",
       "summary": "Turn long recordings into vertical social clips, captioned reels, and verified MP4 exports.",
@@ -2336,6 +3169,51 @@
           "key": "finisher",
           "name": "Motion & Brand Finisher",
           "color": "orange"
+        }
+      ]
+    },
+    {
+      "slug": "yux-builds",
+      "name": "YUX-Builds",
+      "summary": "YUX Builds 內容製作人與影音工作流專員",
+      "category": "Community",
+      "outcome": "Recreate this team without copying chat history or private settings.",
+      "setupMinutes": 2,
+      "package": "packages/yux-builds.md",
+      "manifest": "teams/yux-builds/team.mausteam.json",
+      "readme": "teams/yux-builds/README.md",
+      "members": 1,
+      "skills": [
+        "teams/yux-builds/skills/agents-sdk/SKILL.md",
+        "teams/yux-builds/skills/basin/SKILL.md",
+        "teams/yux-builds/skills/cloudflare-email-service/SKILL.md",
+        "teams/yux-builds/skills/cloudflare-one/SKILL.md",
+        "teams/yux-builds/skills/cloudflare-one-migrations/SKILL.md",
+        "teams/yux-builds/skills/durable-objects/SKILL.md",
+        "teams/yux-builds/skills/k2/SKILL.md",
+        "teams/yux-builds/skills/nextjs-on-cloudflare/SKILL.md",
+        "teams/yux-builds/skills/sandbox-migrate-to-next/SKILL.md",
+        "teams/yux-builds/skills/sandbox-next/SKILL.md",
+        "teams/yux-builds/skills/sandbox-sdk/SKILL.md",
+        "teams/yux-builds/skills/sandbox-stable/SKILL.md",
+        "teams/yux-builds/skills/turnstile-spin/SKILL.md",
+        "teams/yux-builds/skills/web-perf/SKILL.md",
+        "teams/yux-builds/skills/workers-best-practices/SKILL.md",
+        "teams/yux-builds/skills/wrangler/SKILL.md"
+      ],
+      "requires": {
+        "apps": []
+      },
+      "folder": "teams/yux-builds",
+      "kind": "bot",
+      "main": "teams/yux-builds/bot.md",
+      "author": "yuxiang",
+      "avatars": [
+        {
+          "key": "yux-builds",
+          "name": "YUX-Builds",
+          "color": "red",
+          "mascotBody": "drop"
         }
       ]
     },

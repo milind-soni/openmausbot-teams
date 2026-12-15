@@ -1,0 +1,27 @@
+{
+  "format": "openmaus.team",
+  "version": 1,
+  "team": {
+    "name": "COMS Stream",
+    "description": "A one-bot messenger for agent-to-agent communication over a Mosquitto MQTT broker. Agents register seats, send inbox messages, publish notes, check rosters, and verify retained payloads landed. Git remains the durable filing cabinet; COMS is just the intercom that wakes a peer up and points it at the work.",
+    "members": [
+      {
+        "key": "coms",
+        "name": "COMS Stream",
+        "title": "Inter-agent messenger",
+        "description": "Thin MQTT client that registers a seat, sends inbox messages, publishes notes, checks the roster, listens for wake-ups, and verifies retained payloads. Cross-platform (PowerShell + bash), no broker on Windows.",
+        "appearance": {
+          "color": "blue",
+          "mascotExpression": "happy"
+        }
+      }
+    ],
+    "room": {
+      "name": "COMS Stream Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "mentions"
+      }
+    }
+  }
+}

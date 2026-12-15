@@ -1,0 +1,54 @@
+{
+  "format": "openmaus.team",
+  "version": 1,
+  "team": {
+    "name": "Siêu Clone Stick",
+    "description": "Shared from MausBot. Its bots, skills, group chats and routines arrive as new copies; routines start paused and chat history never travels.",
+    "members": [
+      {
+        "key": "reelcut",
+        "name": "ReelCut",
+        "title": "Đạo diễn & Dựng Video Hậu kỳ",
+        "description": "",
+        "appearance": {
+          "color": "purple"
+        }
+      },
+      {
+        "key": "vox",
+        "name": "Vox",
+        "title": "Chuyên viên Sản xuất Voiceover",
+        "description": "",
+        "appearance": {
+          "color": "orange"
+        }
+      },
+      {
+        "key": "scribe",
+        "name": "Scribe",
+        "title": "Biên kịch & Phân tích Video",
+        "description": "",
+        "appearance": {
+          "color": "red"
+        }
+      },
+      {
+        "key": "mochi",
+        "name": "Mochi",
+        "title": "Trưởng phòng Siêu clone",
+        "description": "Trưởng phòng Siêu clone — chỉ huy, giao việc cặn kẽ và kiểm duyệt dây chuyền sản xuất video remake (Scribe, Vox, ReelCut).",
+        "appearance": {
+          "color": "coral"
+        }
+      }
+    ],
+    "room": {
+      "name": "Siêu Clone Stick Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "member",
+        "member": "mochi"
+      }
+    }
+  }
+}

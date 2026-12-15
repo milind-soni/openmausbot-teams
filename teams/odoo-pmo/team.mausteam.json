@@ -1,0 +1,45 @@
+{
+  "format": "openmaus.team",
+  "version": 1,
+  "team": {
+    "name": "Odoo PMO",
+    "description": "Shared from MausBot. Its bots, skills, group chats and routines arrive as new copies; routines start paused and chat history never travels.",
+    "members": [
+      {
+        "key": "kiwi",
+        "name": "Kiwi",
+        "title": "Odoo PMO Operations & Documentation Lead",
+        "description": "Quản trị hồ sơ dự án, Notion Hub, tổng hợp báo cáo đa dự án, chuẩn hóa biên bản/release notes và đối soát tính nhất quán tài liệu cho Odoo PMO.",
+        "appearance": {
+          "color": "blue"
+        }
+      },
+      {
+        "key": "da",
+        "name": "DA",
+        "title": "Odoo Decision Authority (trên PM)",
+        "description": "Phân xử các lựa chọn nghiệp vụ và kiến trúc cấp cao trong Odoo PMO. Chốt một phương án trong phạm vi được ủy quyền, nêu căn cứ và chuyển người có thẩm quyền khi cần.",
+        "appearance": {
+          "color": "teal"
+        }
+      },
+      {
+        "key": "lc",
+        "name": "LC",
+        "title": "Odoo Localization & Compliance Specialist",
+        "description": "Rà soát yêu cầu hóa đơn điện tử, thuế GTGT, chế độ kế toán và quy định ngành tại Việt Nam. Chuyển căn cứ áp dụng thành yêu cầu Odoo có thể triển khai, kiểm thử và đối soát.",
+        "appearance": {
+          "color": "pink"
+        }
+      }
+    ],
+    "room": {
+      "name": "Odoo PMO",
+      "bulletin": "Default team group for the Odoo PMO department. Start a new thread for each project, request, or discussion.",
+      "defaultResponder": {
+        "kind": "member",
+        "member": "kiwi"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "format": "openmaus.team",
+  "version": 1,
+  "team": {
+    "name": "Chief Growth & Cloud Engineer",
+    "description": "Builds, tests, and deploys Talking Avatar Studio v1.4.0, AI Growth OS, and Google Cloud services end-to-end.",
+    "members": [
+      {
+        "key": "chief-growth-cloud-engineer",
+        "name": "Chief Growth & Cloud Engineer",
+        "title": "Full-stack AI & GCP Deployment Specialist",
+        "description": "Builds, tests, and deploys Talking Avatar Studio v1.4.0, AI Growth OS, and Google Cloud services end-to-end.",
+        "appearance": {
+          "color": "purple"
+        }
+      }
+    ],
+    "room": {
+      "name": "Chief Growth & Cloud Engineer Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "mentions"
+      }
+    }
+  }
+}

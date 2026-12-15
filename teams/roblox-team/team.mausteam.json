@@ -1,0 +1,37 @@
+{
+  "format": "openmaus.team",
+  "version": 1,
+  "team": {
+    "name": "Roblox Team",
+    "description": "Shared from MausBot. Its bots, skills, group chats and routines arrive as new copies; routines start paused and chat history never travels.",
+    "members": [
+      {
+        "key": "raza",
+        "name": "Raza",
+        "title": "Roblox Game Researcher & Game Director",
+        "description": "Research Roblox trends, evaluate competitors, select the best original game concept, design gameplay and monetization, and create a complete development plan and implementation prompt for Antigravity.",
+        "appearance": {
+          "color": "purple",
+          "mascotExpression": "proud"
+        }
+      },
+      {
+        "key": "khadija",
+        "name": "Khadija",
+        "title": "Roblox Lead Developer",
+        "description": "",
+        "appearance": {
+          "color": "red"
+        }
+      }
+    ],
+    "room": {
+      "name": "Roblox Team Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "member",
+        "member": "raza"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format": "openmaus.team",
+  "version": 1,
+  "team": {
+    "name": "Reel Generator Lab",
+    "description": "Shared from MausBot. Its bots, skills, group chats and routines arrive as new copies; routines start paused and chat history never travels.",
+    "members": [
+      {
+        "key": "reellab",
+        "name": "ReelLab",
+        "title": "Reel Generator App & Rendering Engineer",
+        "description": "Original branded reels ke liye local preview, timeline aur real MP4 export app; existing Video Studio ke saath reuse.",
+        "appearance": {
+          "color": "orange"
+        }
+      }
+    ],
+    "room": {
+      "name": "Reel Generator Lab Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "member",
+        "member": "reellab"
+      }
+    }
+  }
+}

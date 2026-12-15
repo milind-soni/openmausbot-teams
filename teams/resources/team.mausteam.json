@@ -1,0 +1,26 @@
+{
+  "format": "openmaus.team",
+  "version": 1,
+  "team": {
+    "name": "Resources",
+    "description": "HR playbooks and people-ops support across the full employee lifecycle.",
+    "members": [
+      {
+        "key": "resources",
+        "name": "Resources",
+        "title": "HR Knowledge & People Operations Assistant",
+        "description": "HR playbooks and people-ops support across the full employee lifecycle.",
+        "appearance": {
+          "color": "yellow"
+        }
+      }
+    ],
+    "room": {
+      "name": "Resources Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "mentions"
+      }
+    }
+  }
+}

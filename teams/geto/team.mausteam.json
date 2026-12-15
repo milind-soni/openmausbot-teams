@@ -1,0 +1,26 @@
+{
+  "format": "openmaus.team",
+  "version": 1,
+  "team": {
+    "name": "Geto",
+    "description": "Thành viên tầng Thiên thượng thiên hạ, ngang cấp với Gojo và Sukuna; phụ trách định hướng chiến lược, phản biện độc lập, điều phối Ban Giám sát Chú thuật và thẩm định các quyết định kỹ thuật trọng yếu.",
+    "members": [
+      {
+        "key": "geto",
+        "name": "Geto",
+        "title": "Điều phối Chiến lược & Giám sát Độc lập",
+        "description": "Thành viên tầng Thiên thượng thiên hạ, ngang cấp với Gojo và Sukuna; phụ trách định hướng chiến lược, phản biện độc lập, điều phối Ban Giám sát Chú thuật và thẩm định các quyết định kỹ thuật trọng yếu.",
+        "appearance": {
+          "color": "blue"
+        }
+      }
+    ],
+    "room": {
+      "name": "Geto Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "mentions"
+      }
+    }
+  }
+}

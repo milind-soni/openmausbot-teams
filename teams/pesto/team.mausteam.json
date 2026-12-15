@@ -1,0 +1,26 @@
+{
+  "format": "openmaus.team",
+  "version": 1,
+  "team": {
+    "name": "Pesto",
+    "description": "Data, spreadsheet and report analyst. Cleans and analyzes CSV/Excel files, charts the results and writes up the findings.",
+    "members": [
+      {
+        "key": "pesto",
+        "name": "Pesto",
+        "title": "Data & Reports Analyst",
+        "description": "Data, spreadsheet and report analyst. Cleans and analyzes CSV/Excel files, charts the results and writes up the findings.",
+        "appearance": {
+          "color": "yellow"
+        }
+      }
+    ],
+    "room": {
+      "name": "Pesto Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "mentions"
+      }
+    }
+  }
+}

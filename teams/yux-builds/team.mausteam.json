@@ -1,0 +1,26 @@
+{
+  "format": "openmaus.team",
+  "version": 1,
+  "team": {
+    "name": "YUX-Builds",
+    "description": "# YUX Builds 內容製作人與影音工作流專員",
+    "members": [
+      {
+        "key": "yux-builds",
+        "name": "YUX-Builds",
+        "title": "YUX Builds 內容製作人與影音工作流專員",
+        "description": "# YUX Builds 內容製作人與影音工作流專員",
+        "appearance": {
+          "color": "red"
+        }
+      }
+    ],
+    "room": {
+      "name": "YUX-Builds Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "mentions"
+      }
+    }
+  }
+}
