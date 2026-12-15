@@ -445,11 +445,13 @@
       "folder": "teams/base-dev",
       "kind": "bot",
       "main": "teams/base-dev/bot.md",
+      "author": "Netty DEV",
       "avatars": [
         {
           "key": "base-dev",
           "name": "BASE - DEV",
-          "color": "purple"
+          "color": "purple",
+          "mascotBody": "cursor"
         }
       ]
     },

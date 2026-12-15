@@ -8,7 +8,7 @@ tagline: Especialista em Anúncios de Alta Conversão (Basefy)
 summary: Transforma título e descrição breve de qualquer produto em pacotes completos de anúncio de alta conversão para a Basefy (14 campos prontos para copiar e publicar).
 category: Community
 author:
-  name: MausBot user
+  name: Netty DEV
 license: Unspecified
 outcomes:
   - Recreate this team without copying chat history or private settings.
@@ -23,6 +23,7 @@ agents:
     description: Transforma título e descrição breve de qualquer produto em pacotes completos de anúncio de alta conversão para a Basefy (14 campos prontos para copiar e publicar).
     appearance:
       color: purple
+      mascotBody: cursor
 ---
 
 # BASE - DEV
