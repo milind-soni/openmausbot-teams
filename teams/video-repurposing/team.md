@@ -9,7 +9,7 @@ summary: >-
   animated captions, 9:16 speaker reframing, B-roll, and brand kits, and the Chief of
   Staff coordinates approvals and delivery.
 category: Marketing
-release: 1.0.0
+release: 1.0.1
 author:
   name: LiveCore AI
   url: https://github.com/brajendrak00068/agentic-ai-video-production
@@ -23,7 +23,7 @@ requirements:
   apps:
     - slug: levea
       label: Levea
-      reason: Connect Levea (https://api.livecore.ai/api/v1/misc/mcp) to run cloud video edits, caption templates, brand kits, and MP4 exports.
+      reason: Connect Levea (https://api.livecore.ai/api/v1/misc/mcp) with OAuth sign-in, no API key, to run cloud video edits, caption templates, brand kits, and MP4 exports.
     - slug: google-drive
       label: Google Drive
       optional: true
@@ -50,8 +50,8 @@ agents:
     title: Short-Form & Pacing Specialist
     description: >-
       Transforms long recordings into vertical 9:16 clips for TikTok, Instagram Reels, and
-      YouTube Shorts using Levea's autonomous_edit and queue_edit tools, removing silences
-      and tracking the active speaker.
+      YouTube Shorts by planning the cut and running it with Levea's execute_batch tool,
+      removing silences and tracking the active speaker.
     appearance:
       color: cyan
     skills:
@@ -108,6 +108,6 @@ playbooks:
     instructions: >-
       1. Inspect the project or uploaded asset via list_projects / list_assets.
       2. Confirm the desired clip count, aspect ratio (9:16), caption template (via list_caption_templates), and brand kit (via list_brand_kits).
-      3. Send the full editing brief in a single queue_edit or autonomous_edit call so Levea's planner decomposes clip selection, silence removal, speaker tracking, captions, and MP4 export together.
-      4. Poll check_task_status or check_job_status until terminal, then report the MP4 URLs and verification status.
+      3. Read the source with source_map, plan the cut, find the actions with search_tools, and run them with execute_batch (cuts and reframe, then captions, then audio).
+      4. Check frames with render_preview, run VERIFY_EDIT and fix its findings, then run EXPORT_VIDEO after approval. Poll check_job_status until terminal and report the MP4 URLs and verification findings.
 ---
